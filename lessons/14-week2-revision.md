@@ -2,8 +2,8 @@
 
 **DAY 14 – WEEK 2 REVIEW & INTEGRATED RESUME EXERCISE**
 
-**Module:** Resume Sections\
-**Duration:** 10–15 minutes\
+**Module:** Resume Sections
+**Duration:** 10–15 minutes
 **Today's focus:** Bringing all the major resume sections together into one clear, professional and well-structured resume.
 
 ## **1. Learning Objective**
